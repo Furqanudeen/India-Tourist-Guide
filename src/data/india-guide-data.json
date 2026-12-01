@@ -345,7 +345,7 @@
       "tagline": "The Heartland of Sacred Rivers, Mughal Grandeur & Living History",
       "rating": 4.8,
       "featured": true,
-      "banner": "https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&w=1200&q=80",
+      "banner": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Taj_Mahal_%28Edited%29.jpeg/1280px-Taj_Mahal_%28Edited%29.jpeg",
       "bestMonths": "October to March",
       "peakSeason": "Winter",
       "avgBudgetPerDay": 2000,
@@ -375,28 +375,28 @@
           "name": "Taj Mahal",
           "city": "Agra",
           "tag": "7 Wonders of the World",
-          "image": "https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&w=600&q=80",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Taj_Mahal_%28Edited%29.jpeg/1280px-Taj_Mahal_%28Edited%29.jpeg",
           "desc": "Ivory-white marble mausoleum on the south bank of the Yamuna, a sublime testament to eternal love."
         },
         {
           "name": "Dashashwamedh Ghat",
           "city": "Varanasi",
           "tag": "Sacred Mother Ganga",
-          "image": "https://images.unsplash.com/photo-1561361513-2d000a50f0dc?auto=format&fit=crop&w=600&q=80",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Dasaswamedh_ghat-varanasi_india-andres_larin.jpg/1280px-Dasaswamedh_ghat-varanasi_india-andres_larin.jpg",
           "desc": "Experience dawn boat rides witnessing spiritual life and the captivating evening Maha Aarti."
         },
         {
           "name": "Bara Imambara",
           "city": "Lucknow",
           "tag": "Architectural Marvel",
-          "image": "https://images.unsplash.com/photo-1620619767323-b95a89183081?auto=format&fit=crop&w=600&q=80",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Bara_Imambara_Lucknow.jpg/1280px-Bara_Imambara_Lucknow.jpg",
           "desc": "Vast vaulted hall built without iron or wood beams, housing the famous Bhool Bhulaiya labyrinth."
         },
         {
           "name": "Fatehpur Sikri",
           "city": "Agra",
           "tag": "Red Sandstone City",
-          "image": "https://images.unsplash.com/photo-1587474260584-136574528ed5?auto=format&fit=crop&w=600&q=80",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Fatehput_Sikiri_Buland_Darwaza_gate_2010.jpg/1280px-Fatehput_Sikiri_Buland_Darwaza_gate_2010.jpg",
           "desc": "Emperor Akbar's abandoned 16th-century imperial capital featuring the towering Buland Darwaza."
         }
       ],
@@ -546,7 +546,7 @@
       "tagline": "Tirupati Balaji Abode, Araku Coffee Valleys & Kalamkari Art",
       "rating": 4.6,
       "featured": false,
-      "banner": "https://images.unsplash.com/photo-1616423640778-28d1b53229bd?auto=format&fit=crop&w=1200&q=80",
+      "banner": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Tirumala_090615.jpg/1280px-Tirumala_090615.jpg",
       "bestMonths": "October to March",
       "peakSeason": "Winter",
       "avgBudgetPerDay": 2100,
@@ -576,28 +576,28 @@
           "name": "Tirumala Venkateswara Temple",
           "city": "Tirupati",
           "tag": "Sacred Hill Shrine",
-          "image": "https://images.unsplash.com/photo-1616423640778-28d1b53229bd?auto=format&fit=crop&w=600&q=80",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Tirumala_090615.jpg/1280px-Tirumala_090615.jpg",
           "desc": "Opulent Dravidian gold-plated temple atop seven holy Seshachalam hills, welcoming millions of pilgrims."
         },
         {
           "name": "Araku Valley & Borra Caves",
           "city": "Visakhapatnam",
           "tag": "Eastern Ghats Haven",
-          "image": "https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=600&q=80",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Borra_caves%2C_Viskhapatnam.jpg/1280px-Borra_caves%2C_Viskhapatnam.jpg",
           "desc": "Million-year-old limestone stalactite caves surrounded by cloud-kissed organic coffee plantations."
         },
         {
           "name": "Lepakshi Veerabhadra Temple",
           "city": "Anantapur",
           "tag": "Vijayanagara Wonder",
-          "image": "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=600&q=80",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Veerabhadra_Temple_Tower.JPG/1280px-Veerabhadra_Temple_Tower.JPG",
           "desc": "Exquisite 16th-century stone temple famous for its mysterious hanging pillar and colossal monolithic Nandi bull."
         },
         {
           "name": "Rushikonda Beach & Submarine Museum",
           "city": "Visakhapatnam",
           "tag": "Coastal Jewel",
-          "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=600&q=80",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Rushikonda_beach_view_001.jpg/1280px-Rushikonda_beach_view_001.jpg",
           "desc": "Golden sand beach with water sports and India's only decommissioned submarine museum (INS Kursura)."
         }
       ],
@@ -747,7 +747,7 @@
       "tagline": "The Cradle of Buddhism & Ancient Nalanda University",
       "rating": 4.5,
       "featured": false,
-      "banner": "https://images.unsplash.com/photo-1561361513-2d000a50f0dc?auto=format&fit=crop&w=1200&q=80",
+      "banner": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Mahabodhitemple.jpg/1280px-Mahabodhitemple.jpg",
       "bestMonths": "October to March",
       "peakSeason": "Winter",
       "avgBudgetPerDay": 1800,
@@ -777,28 +777,28 @@
           "name": "Mahabodhi Temple & Bodhi Tree",
           "city": "Bodh Gaya",
           "tag": "UNESCO World Heritage",
-          "image": "https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=600&q=80",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Mahabodhitemple.jpg/1280px-Mahabodhitemple.jpg",
           "desc": "50-meter pyramidical brick temple housing the sacred Diamond Throne where the Buddha meditated."
         },
         {
           "name": "Ruins of Nalanda University",
           "city": "Nalanda",
           "tag": "Ancient Learning Hub",
-          "image": "https://images.unsplash.com/photo-1599661046289-e31897846e41?auto=format&fit=crop&w=600&q=80",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Temple_No.-_3%2C_Nalanda_Archaeological_Site.jpg/1280px-Temple_No.-_3%2C_Nalanda_Archaeological_Site.jpg",
           "desc": "Vast 5th-century CE red-brick ruins of lecture halls, meditation cells, and stupas."
         },
         {
           "name": "Rajgir Ropeway & Peace Pagoda",
           "city": "Rajgir",
           "tag": "Vishwa Shanti Stupa",
-          "image": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=600&q=80",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Shanti_Stupa_at_Rajgir_%28cropped%29.jpg/1280px-Shanti_Stupa_at_Rajgir_%28cropped%29.jpg",
           "desc": "Scenic aerial chairlift climbing Ratnagiri Hill to a gleaming white Japanese Peace Pagoda."
         },
         {
           "name": "Barabar Caves",
           "city": "Jehanabad",
           "tag": "Mauryan Rock-Cut Architecture",
-          "image": "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=600&q=80",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Lomas_Rishi_entrance.jpg/1280px-Lomas_Rishi_entrance.jpg",
           "desc": "Oldest surviving rock-cut caves in India dating back to the Mauryan Empire (322-185 BCE) with mirror-polished granite interiors."
         }
       ],
@@ -948,7 +948,7 @@
       "tagline": "Epic Battlefield of Kurukshetra & Surajkund Crafts",
       "rating": 4.4,
       "featured": false,
-      "banner": "https://images.unsplash.com/photo-1620619767323-b95a89183081?auto=format&fit=crop&w=1200&q=80",
+      "banner": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Holy_pic_kkr.jpg/1280px-Holy_pic_kkr.jpg",
       "bestMonths": "October to March",
       "peakSeason": "Winter",
       "avgBudgetPerDay": 2000,
@@ -978,28 +978,28 @@
           "name": "Brahma Sarovar & Jyotisar",
           "city": "Kurukshetra",
           "tag": "Gita Birthplace",
-          "image": "https://images.unsplash.com/photo-1588714477688-cf28a50e94f7?auto=format&fit=crop&w=600&q=80",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Holy_pic_kkr.jpg/1280px-Holy_pic_kkr.jpg",
           "desc": "Colossal sacred water body and the holy banyan tree marking where Lord Krishna delivered the Bhagavad Gita."
         },
         {
           "name": "Yadavindra Gardens (Pinjore)",
           "city": "Pinjore",
           "tag": "17th-Century Mughal Terrace",
-          "image": "https://images.unsplash.com/photo-1599661046289-e31897846e41?auto=format&fit=crop&w=600&q=80",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Pinjore_Garden_Panchkula.jpg/1280px-Pinjore_Garden_Panchkula.jpg",
           "desc": "Seven-tiered Mughal terraced pleasure garden with illuminated fountains and Shish Mahal pavilion."
         },
         {
           "name": "Sultanpur National Park",
           "city": "Gurugram",
           "tag": "Migratory Bird Sanctuary",
-          "image": "https://images.unsplash.com/photo-1575550959106-5a7defe28b56?auto=format&fit=crop&w=600&q=80",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Sultanpur_Bird_Sanctuary%2C_Gurgaon.jpg/1280px-Sultanpur_Bird_Sanctuary%2C_Gurgaon.jpg",
           "desc": "Lush wetland hosting over 250 species of resident and winter migratory birds including Siberian cranes."
         },
         {
           "name": "Surajkund Ancient Amphitheatre",
           "city": "Faridabad",
           "tag": "10th-Century Sun Reservoir",
-          "image": "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=600&q=80",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Suraj_Kund.jpg/1280px-Suraj_Kund.jpg",
           "desc": "Semicircular stepped stone amphitheater and water reservoir host to the world's largest crafts mela in February."
         }
       ],
@@ -1082,7 +1082,7 @@
       "tagline": "The Boulders of Hampi, Coorg Coffee & Royal Mysore",
       "rating": 4.8,
       "featured": false,
-      "banner": "https://images.unsplash.com/photo-1584551246679-0daf3d275d0f?auto=format&fit=crop&w=1200&q=80",
+      "banner": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Wide_angle_of_Galigopuram_of_Virupaksha_Temple%2C_Hampi_%2804%29_%28cropped%29.jpg/1280px-Wide_angle_of_Galigopuram_of_Virupaksha_Temple%2C_Hampi_%2804%29_%28cropped%29.jpg",
       "bestMonths": "October to March",
       "peakSeason": "Winter",
       "avgBudgetPerDay": 2400,
@@ -1112,28 +1112,28 @@
           "name": "Hampi Monumental Ruins",
           "city": "Vijayanagara",
           "tag": "UNESCO World Heritage",
-          "image": "https://images.unsplash.com/photo-1584551246679-0daf3d275d0f?auto=format&fit=crop&w=600&q=80",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Wide_angle_of_Galigopuram_of_Virupaksha_Temple%2C_Hampi_%2804%29_%28cropped%29.jpg/1280px-Wide_angle_of_Galigopuram_of_Virupaksha_Temple%2C_Hampi_%2804%29_%28cropped%29.jpg",
           "desc": "Boulder-strewn surreal landscape housing the Stone Chariot, musical pillars of Vittala Temple, and Virupaksha."
         },
         {
           "name": "Mysore Palace & Chamundi Hill",
           "city": "Mysuru",
           "tag": "Indo-Saracenic Royal Wonder",
-          "image": "https://images.unsplash.com/photo-1599661046289-e31897846e41?auto=format&fit=crop&w=600&q=80",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Mysore_Palace_Morning.jpg/1280px-Mysore_Palace_Morning.jpg",
           "desc": "Grand royal palace of the Wadiyars with stained glass ceilings, jewel-encrusted golden thrones, and illuminated courtyards."
         },
         {
           "name": "Coorg Coffee Plantations & Abbey Falls",
           "city": "Madikeri",
           "tag": "Scotland of India",
-          "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=600&q=80",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Abbey_Falls_New.jpg/1280px-Abbey_Falls_New.jpg",
           "desc": "Misty highlands covered in coffee estates, spice trails, and roaring cascades."
         },
         {
           "name": "Badami Caves & Pattadakal",
           "city": "Bagalkot",
           "tag": "Chalukyan Rock-Cut Shrines",
-          "image": "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=600&q=80",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Pattadakal_000.JPG/1280px-Pattadakal_000.JPG",
           "desc": "6th-century red sandstone rock-cut shrines overlooking the tranquil waters of Agastya Lake."
         }
       ],
@@ -1417,7 +1417,7 @@
       "tagline": "The Hornbill Festival & Emerald Dzukou Valley",
       "rating": 4.8,
       "featured": false,
-      "banner": "https://images.unsplash.com/photo-1596895111956-bf1cf0599ce5?auto=format&fit=crop&w=1200&q=80",
+      "banner": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Breathtaking_beauty_of_Dzukou_Valley_in_Manipur-Nagaland_border_%28edit%29.jpg/1280px-Breathtaking_beauty_of_Dzukou_Valley_in_Manipur-Nagaland_border_%28edit%29.jpg",
       "bestMonths": "October to May",
       "peakSeason": "Winter",
       "avgBudgetPerDay": 2400,
@@ -1447,28 +1447,28 @@
           "name": "Kisama Heritage Village",
           "city": "Kohima",
           "tag": "Hornbill Festival Arena",
-          "image": "https://images.unsplash.com/photo-1596895111956-bf1cf0599ce5?auto=format&fit=crop&w=600&q=80",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Kisama_main_arena_Hornbill_Festival_2019.jpg/1280px-Kisama_main_arena_Hornbill_Festival_2019.jpg",
           "desc": "Permanent tribal cultural village featuring traditional Morungs (dormitories), ceremonial log drums, and totems."
         },
         {
           "name": "Dzukou Valley",
           "city": "Kohima / Japfu",
           "tag": "Trekker's Paradise",
-          "image": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=600&q=80",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Breathtaking_beauty_of_Dzukou_Valley_in_Manipur-Nagaland_border_%28edit%29.jpg/1280px-Breathtaking_beauty_of_Dzukou_Valley_in_Manipur-Nagaland_border_%28edit%29.jpg",
           "desc": "Rolling emerald green dwarf-bamboo hills dissected by crystal meandering streams at 8,000 ft."
         },
         {
           "name": "Khonoma Green Village",
           "city": "Kohima",
           "tag": "Asia's First Green Village",
-          "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=600&q=80",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/View_of_Khonoma_%282024%29.jpg/1280px-View_of_Khonoma_%282024%29.jpg",
           "desc": "700-year-old Angami village renowned for community ban on logging and hillside terraced farming."
         },
         {
           "name": "Kohima War Cemetery",
           "city": "Kohima",
           "tag": "WWII Historic Memorial",
-          "image": "https://images.unsplash.com/photo-1575550959106-5a7defe28b56?auto=format&fit=crop&w=600&q=80",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Cemetery_with_kohima.jpeg/1280px-Cemetery_with_kohima.jpeg",
           "desc": "Immaculately maintained memorial on Garrison Hill overlooking the famous Battle of the Tennis Court."
         }
       ],
@@ -1484,7 +1484,7 @@
       "tagline": "Konark Sun Temple, Puri Jagannath Rath & Chilika Lake",
       "rating": 4.7,
       "featured": false,
-      "banner": "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=1200&q=80",
+      "banner": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Konarka_Temple.jpg/1280px-Konarka_Temple.jpg",
       "bestMonths": "October to March",
       "peakSeason": "Winter",
       "avgBudgetPerDay": 2000,
@@ -1514,28 +1514,28 @@
           "name": "Konark Sun Temple",
           "city": "Puri",
           "tag": "UNESCO World Heritage",
-          "image": "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=600&q=80",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Konarka_Temple.jpg/1280px-Konarka_Temple.jpg",
           "desc": "Gigantic stone chariot with 24 carved sundial wheels pulled by 7 stone horses, aligned to the sunrise."
         },
         {
           "name": "Jagannath Temple & Golden Beach",
           "city": "Puri",
           "tag": "Char Dham Sacred Shrine",
-          "image": "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=600&q=80",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Shri_Jagannath_temple.jpg/1280px-Shri_Jagannath_temple.jpg",
           "desc": "12th-century holy shrine hosting the world-famous Chariot Festival, beside a pristine Blue Flag beach."
         },
         {
           "name": "Chilika Lake & Satapada",
           "city": "Puri / Ganjam",
           "tag": "Dolphin Lagoon",
-          "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=600&q=80",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/9/94/Birds_eyeview_of_Chilika_Lake.jpg",
           "desc": "Vast wetland lagoon hosting migratory Siberian birds and boat safaris to spot endangered Irrawaddy dolphins."
         },
         {
           "name": "Udayagiri & Khandagiri Caves",
           "city": "Bhubaneswar",
           "tag": "Jain Rock-Cut Hermitages",
-          "image": "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=600&q=80",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Khandagari_and_Udaygiri_featured_image.jpg/1280px-Khandagari_and_Udaygiri_featured_image.jpg",
           "desc": "2nd-century BCE rock-cut monastic caves carved under King Kharavela featuring the famous Hathigumpha inscription."
         }
       ],
@@ -1685,7 +1685,7 @@
       "tagline": "Charminar, Golconda Diamonds & World-Famous Biryani",
       "rating": 4.7,
       "featured": false,
-      "banner": "https://images.unsplash.com/photo-1572455857811-045fb4255b5d?auto=format&fit=crop&w=1200&q=80",
+      "banner": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Charminar_Hyderabad_1.jpg/1280px-Charminar_Hyderabad_1.jpg",
       "bestMonths": "October to March",
       "peakSeason": "Winter",
       "avgBudgetPerDay": 2300,
@@ -1715,28 +1715,28 @@
           "name": "Charminar & Laad Bazaar",
           "city": "Hyderabad",
           "tag": "Four Minarets of Hyderabad",
-          "image": "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=600&q=80",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Charminar_Hyderabad_1.jpg/1280px-Charminar_Hyderabad_1.jpg",
           "desc": "16th-century grand monument surrounded by bustling bazaars selling natural pearls and lac bangles."
         },
         {
           "name": "Golconda Fort & Qutb Shahi Tombs",
           "city": "Hyderabad",
           "tag": "Acoustic Wonder Citadel",
-          "image": "https://images.unsplash.com/photo-1572455857811-045fb4255b5d?auto=format&fit=crop&w=600&q=80",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Golconda_Fort_005.jpg/1280px-Golconda_Fort_005.jpg",
           "desc": "Massive medieval fortress famous for acoustic clapping signals and origin of the Koh-i-Noor diamond."
         },
         {
           "name": "Ramappa Temple",
           "city": "Mulugu",
           "tag": "UNESCO World Heritage",
-          "image": "https://images.unsplash.com/photo-1599661046289-e31897846e41?auto=format&fit=crop&w=600&q=80",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Ramappa_Temple_%28Human_Scale%29.jpg/1280px-Ramappa_Temple_%28Human_Scale%29.jpg",
           "desc": "13th-century Kakatiya temple crafted from sandbox foundation and floating bricks with exquisite basalt dancers."
         },
         {
           "name": "Salar Jung Museum",
           "city": "Hyderabad",
           "tag": "World Treasure House",
-          "image": "https://images.unsplash.com/photo-1572455857811-045fb4255b5d?auto=format&fit=crop&w=600&q=80",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Salar_Jung_Museum%2C_Hyderabad%2C_India.jpg/1280px-Salar_Jung_Museum%2C_Hyderabad%2C_India.jpg",
           "desc": "One of the world's greatest one-man antique collections including the veiled marble statue of Rebecca."
         }
       ],
@@ -1886,7 +1886,7 @@
       "tagline": "Durga Puja Carnivals, Darjeeling Toy Train & Sundarban Mangroves",
       "rating": 4.8,
       "featured": false,
-      "banner": "https://images.unsplash.com/photo-1570168007204-dfb528c6958f?auto=format&fit=crop&w=1200&q=80",
+      "banner": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Victoria_Memorial_situated_in_Kolkata.jpg/1280px-Victoria_Memorial_situated_in_Kolkata.jpg",
       "bestMonths": "October to March",
       "peakSeason": "Autumn",
       "avgBudgetPerDay": 2100,
@@ -1916,28 +1916,28 @@
           "name": "Victoria Memorial & Howrah Bridge",
           "city": "Kolkata",
           "tag": "City of Joy Icons",
-          "image": "https://images.unsplash.com/photo-1558431382-27e303142255?auto=format&fit=crop&w=600&q=80",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Howrah_bridge_at_night.jpg/1280px-Howrah_bridge_at_night.jpg",
           "desc": "White Makrana marble monument set in sprawling gardens, beside the iconic cantilever steel bridge across Hooghly."
         },
         {
           "name": "Darjeeling Tiger Hill & Tea Gardens",
           "city": "Darjeeling",
           "tag": "Queen of the Hills",
-          "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=600&q=80",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Kanchenjunga_range_from_tea_gardens_of_darjeeling.jpg/1280px-Kanchenjunga_range_from_tea_gardens_of_darjeeling.jpg",
           "desc": "Golden sunrise views over Mt. Kanchenjunga and vintage Toy Train rides winding through misty tea estates."
         },
         {
           "name": "Sundarbans Mangrove Delta",
           "city": "South 24 Parganas",
           "tag": "UNESCO Biosphere Reserve",
-          "image": "https://images.unsplash.com/photo-1575550959106-5a7defe28b56?auto=format&fit=crop&w=600&q=80",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Mangrove_Vegetation_of_Sundarban%2C_West_Bengal%2C_India_05.jpg/1280px-Mangrove_Vegetation_of_Sundarban%2C_West_Bengal%2C_India_05.jpg",
           "desc": "Vast tidal mangrove waterways explored via motorboats to spot wild tigers, estuarine crocodiles, and spotted deer."
         },
         {
           "name": "Dakshineswar & Belur Math",
           "city": "Kolkata",
           "tag": "Spiritual Waterfront",
-          "image": "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=600&q=80",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Dakhineshwar_Temple_beside_the_Hoogly%2C_West_Bengal.JPG/1280px-Dakhineshwar_Temple_beside_the_Hoogly%2C_West_Bengal.JPG",
           "desc": "Historic 19th-century riverside Kali temple and Ramakrishna Mission headquarters symbolizing unity of faiths."
         }
       ],
@@ -2020,7 +2020,7 @@
       "tagline": "The City Beautiful, Le Corbusier Architecture & Rock Garden",
       "rating": 4.6,
       "featured": false,
-      "banner": "https://images.unsplash.com/photo-1620619767323-b95a89183081?auto=format&fit=crop&w=1200&q=80",
+      "banner": "https://upload.wikimedia.org/wikipedia/commons/0/05/Chandigarh_Capitol_Complex_-_Le_Corbusier_-_Open_hand_monument.jpg",
       "bestMonths": "October to March",
       "peakSeason": "Winter",
       "avgBudgetPerDay": 2200,
@@ -2050,28 +2050,28 @@
           "name": "Nek Chand's Rock Garden",
           "city": "Sector 1",
           "tag": "Recycled Art Wonder",
-          "image": "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=600&q=80",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Chandigarh_Rock_Garden_4.jpg/1280px-Chandigarh_Rock_Garden_4.jpg",
           "desc": "Fantasy kingdom of courtyards, waterfalls, and sculptures sculpted from broken bangles, ceramic tiles, and discarded sockets."
         },
         {
           "name": "Sukhna Lake",
           "city": "Sector 1",
           "tag": "Man-Made Serenity",
-          "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=600&q=80",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Sukhna_Lake_Chandigarh_India.jpg",
           "desc": "3 sq km peaceful lake at the base of the Shivalik hills, beloved for paddle boating and jogging."
         },
         {
           "name": "Capitol Complex & Open Hand",
           "city": "Sector 1",
           "tag": "UNESCO Modernist Architecture",
-          "image": "https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?auto=format&fit=crop&w=600&q=80",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Palace_of_Assembly_Chandigarh_2006.jpg/1280px-Palace_of_Assembly_Chandigarh_2006.jpg",
           "desc": "Le Corbusier's iconic concrete masterpieces including the Secretariat, High Court, and rotating Open Hand Monument."
         },
         {
           "name": "Zakir Hussain Rose Garden",
           "city": "Sector 16",
           "tag": "Asia's Largest Rose Park",
-          "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=600&q=80",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Rose_Garden_%2CChandigarh%2CIndia.jpg/1280px-Rose_Garden_%2CChandigarh%2CIndia.jpg",
           "desc": "30-acre landscaped park displaying 1,600 varieties of blooming roses and medicinal trees."
         }
       ],
@@ -2355,7 +2355,7 @@
       "tagline": "French Quarter Bougainvillea, Auroville & Seaside Promenade",
       "rating": 4.7,
       "featured": false,
-      "banner": "https://images.unsplash.com/photo-1587974928442-77dc3e0dba72?auto=format&fit=crop&w=1200&q=80",
+      "banner": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/French_Quarter%2C_Pondicherry_%288%29_%2823662063428%29.jpg/1280px-French_Quarter%2C_Pondicherry_%288%29_%2823662063428%29.jpg",
       "bestMonths": "October to March",
       "peakSeason": "Winter",
       "avgBudgetPerDay": 2300,
@@ -2385,28 +2385,28 @@
           "name": "White Town (French Quarter)",
           "city": "Puducherry",
           "tag": "Colonial French Charm",
-          "image": "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=600&q=80",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/French_Quarter%2C_Pondicherry_%288%29_%2823662063428%29.jpg/1280px-French_Quarter%2C_Pondicherry_%288%29_%2823662063428%29.jpg",
           "desc": "Cobblestone streets lined with pastel yellow colonial mansions, chic boutiques, and flowering bougainvillea."
         },
         {
           "name": "Matrimandir & Auroville",
           "city": "Auroville",
           "tag": "Golden Geodesic Sphere",
-          "image": "https://images.unsplash.com/photo-1589182373726-e4f658ab50f0?auto=format&fit=crop&w=600&q=80",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/The_Matrimandir_in_Auroville%2C_Tamil_Nadu%2C_India.jpg/1280px-The_Matrimandir_in_Auroville%2C_Tamil_Nadu%2C_India.jpg",
           "desc": "Golden dome in an international township, featuring an inner white marble silent meditation chamber."
         },
         {
           "name": "Promenade Beach (Goubert Avenue)",
           "city": "Puducherry",
           "tag": "Seaside Walkway",
-          "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=600&q=80",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Pondicherry-Rock_beach_aerial_view.jpg/1280px-Pondicherry-Rock_beach_aerial_view.jpg",
           "desc": "1.5 km scenic vehicular-free evening ocean promenade with sea spray and French war memorial."
         },
         {
           "name": "Paradise Beach & Chunnambar",
           "city": "Chunnambar",
           "tag": "Golden Sand Spit",
-          "image": "https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=600&q=80",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Paradise_beach.jpg/1280px-Paradise_beach.jpg",
           "desc": "Scenic backwater boat ferry ride reaching an isolated spit of golden sand and blue sea."
         }
       ],
@@ -3069,7 +3069,7 @@
       "pricePerNight": 4600,
       "rating": 4.8,
       "reviewsCount": 440,
-      "image": "https://images.unsplash.com/photo-1589182373726-e4f658ab50f0?auto=format&fit=crop&w=600&q=80",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Pondicherry-French_Quarter-WUS02277.jpg/1280px-Pondicherry-French_Quarter-WUS02277.jpg",
       "amenities": [
         "Courtyard Dining",
         "Vintage Chettinad Teak Wood Suites",
