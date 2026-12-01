@@ -2154,7 +2154,7 @@
       "tagline": "The Historic Capital, Qutub Minar, Red Fort & Chandni Chowk Food",
       "rating": 4.8,
       "featured": false,
-      "banner": "https://images.unsplash.com/photo-1587474260584-136574528ed5?auto=format&fit=crop&w=1200&q=80",
+      "banner": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/India_Gate_front.jpg/1280px-India_Gate_front.jpg",
       "bestMonths": "October to March",
       "peakSeason": "Winter",
       "avgBudgetPerDay": 2400,
@@ -2184,28 +2184,28 @@
           "name": "Red Fort (Lal Qila) & Jama Masjid",
           "city": "Old Delhi",
           "tag": "UNESCO Mughal Grandeur",
-          "image": "https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=600&q=80",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Delhi_fort.jpg/1280px-Delhi_fort.jpg",
           "desc": "17th-century red sandstone imperial palace of Shah Jahan and India's largest historic congregational mosque."
         },
         {
           "name": "Qutub Minar & Iron Pillar",
           "city": "Mehrauli",
           "tag": "UNESCO World's Tallest Brick Minaret",
-          "image": "https://images.unsplash.com/photo-1587474260584-136574528ed5?auto=format&fit=crop&w=600&q=80",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Qutb_Minar_2022.jpg/1280px-Qutb_Minar_2022.jpg",
           "desc": "73m soaring 12th-century victory tower and the 1,600-year-old rust-resistant metallurgical iron pillar."
         },
         {
           "name": "Humayun's Tomb & Sunder Nursery",
           "city": "Nizamuddin",
           "tag": "UNESCO Garden Tomb",
-          "image": "https://images.unsplash.com/photo-1599661046289-e31897846e41?auto=format&fit=crop&w=600&q=80",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Tomb_of_Humayun%2C_Delhi.jpg/1280px-Tomb_of_Humayun%2C_Delhi.jpg",
           "desc": "Symmetrical Persian-style red-sandstone and marble mausoleum that inspired the Taj Mahal, beside a 90-acre heritage park."
         },
         {
           "name": "India Gate & Kartavya Path",
           "city": "Central Delhi",
           "tag": "National War Memorial",
-          "image": "https://images.unsplash.com/photo-1599661046289-e31897846e41?auto=format&fit=crop&w=600&q=80",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/India_Gate_front.jpg/1280px-India_Gate_front.jpg",
           "desc": "42-meter ceremonial triumphal arch honoring Indian soldiers, flanked by illuminated fountains and lawns."
         }
       ],
@@ -2815,7 +2815,7 @@
       "pricePerNight": 14500,
       "rating": 4.9,
       "reviewsCount": 312,
-      "image": "https://images.unsplash.com/photo-1599661046289-e31897846e41?auto=format&fit=crop&w=600&q=80",
+      "image": "https://images.unsplash.com/photo-1660734430854-6e5f1c50788c?auto=format&fit=crop&w=600&q=80",
       "amenities": [
         "Rooftop View of Jama Masjid",
         "Air Conditioning",

@@ -95,15 +95,15 @@ const STATE_CENTERS = {
 
 // Small territory quick pins for easy tapping
 const SMALL_TERRITORIES = [
-  { id: 'ladakh', name: 'Ladakh', cx: 175, cy: 65, badge: 'High Passes' },
-  { id: 'jammu-and-kashmir', name: 'J&K', cx: 145, cy: 65, badge: 'Paradise on Earth' },
-  { id: 'delhi', name: 'Delhi', cx: 186, cy: 210, badge: 'Capital UT' },
-  { id: 'goa', name: 'Goa', cx: 122, cy: 512, badge: 'Beaches' },
-  { id: 'chandigarh-ut', name: 'Chandigarh', cx: 180, cy: 160, badge: 'City Beautiful' },
-  { id: 'puducherry', name: 'Puducherry', cx: 268, cy: 546, badge: 'French Riviera' },
-  { id: 'lakshadweep', name: 'Lakshadweep', cx: 99, cy: 627, badge: 'Coral Islands' },
-  { id: 'andaman-and-nicobar-islands', name: 'Andaman & Nicobar', cx: 521, cy: 608, badge: 'Emerald Isles' },
-  { id: 'dadra-nagar-haveli-daman-diu', name: 'Daman & Diu', cx: 54, cy: 391, badge: 'Coastal UT' }
+  { id: 'ladakh', code: 'jk', name: 'Ladakh', cx: 175, cy: 65, badge: 'High Passes', showPinOnMap: false },
+  { id: 'jammu-and-kashmir', code: 'jk', name: 'J&K', cx: 145, cy: 65, badge: 'Paradise on Earth', showPinOnMap: false },
+  { id: 'delhi', code: 'dl', name: 'Delhi', cx: 188, cy: 209, badge: 'Capital UT', showPinOnMap: true, isCapital: true },
+  { id: 'goa', code: 'ga', name: 'Goa', cx: 122, cy: 512, badge: 'Beaches', showPinOnMap: true },
+  { id: 'chandigarh-ut', code: 'ch', name: 'Chandigarh', cx: 180, cy: 160, badge: 'City Beautiful', showPinOnMap: true },
+  { id: 'puducherry', code: 'py', name: 'Puducherry', cx: 268, cy: 546, badge: 'French Riviera', showPinOnMap: true },
+  { id: 'lakshadweep', code: 'ld', name: 'Lakshadweep', cx: 99, cy: 627, badge: 'Coral Islands', showPinOnMap: true },
+  { id: 'andaman-and-nicobar-islands', code: 'an', name: 'Andaman & Nicobar', cx: 521, cy: 608, badge: 'Emerald Isles', showPinOnMap: true },
+  { id: 'dadra-nagar-haveli-daman-diu', code: 'dd', name: 'Daman & Diu', cx: 54, cy: 391, badge: 'Coastal UT', showPinOnMap: true }
 ];
 
 export default function InteractiveMap({
@@ -583,22 +583,6 @@ export default function InteractiveMap({
                 })}
               </g>
 
-              {/* Territory Indicator Rings for tiny UTs & Islands */}
-              <g id="territory-pins" pointerEvents="none">
-                {SMALL_TERRITORIES.map((ut) => (
-                  <circle
-                    key={ut.id}
-                    cx={ut.cx}
-                    cy={ut.cy}
-                    r={selectedStateId === ut.id ? 8 : 4.5}
-                    fill={selectedStateId === ut.id ? '#ea580c' : '#ffffff'}
-                    stroke="#0f172a"
-                    strokeWidth={selectedStateId === ut.id ? 2.5 : 1.5}
-                    className="transition-all duration-200"
-                  />
-                ))}
-              </g>
-
               {/* State Abbreviation Labels */}
               {showLabels && (
                 <g id="state-labels" pointerEvents="none" className="text-[10px] font-black select-none">
@@ -607,7 +591,8 @@ export default function InteractiveMap({
                     const isSelected = selectedStateId === guideId;
                     const abbr = STATE_ABBR[code];
                     
-                    // Don't clutter tiny dots unless zoomed or selected
+                    // Delhi uses a dedicated capital callout marker; don't clutter tiny dots unless zoomed
+                    if (code === 'dl') return null;
                     if (['dd', 'dn', 'ch'].includes(code) && zoomLevel < 1.3) return null;
 
                     return (
@@ -631,6 +616,107 @@ export default function InteractiveMap({
                   })}
                 </g>
               )}
+
+              {/* Interactive Territory Indicator Rings & National Capital (Delhi) Marker */}
+              <g id="territory-pins">
+                {SMALL_TERRITORIES.filter(ut => ut.showPinOnMap).map((ut) => {
+                  const isSelected = selectedStateId === ut.id;
+                  const isHovered = hoveredLocationId === ut.code;
+
+                  if (ut.isCapital) {
+                    return (
+                      <g
+                        key={ut.id}
+                        className="cursor-pointer"
+                        onClick={() => setSelectedStateId(ut.id)}
+                        onMouseEnter={(e) => handleMouseEnter(e, ut.code)}
+                      >
+                        {/* Generous invisible hit area for Delhi */}
+                        <circle cx={ut.cx} cy={ut.cy} r={12} fill="transparent" />
+
+                        {/* Outer Capital Halo */}
+                        <circle
+                          cx={ut.cx}
+                          cy={ut.cy}
+                          r={isSelected || isHovered ? 9.5 : 7}
+                          fill={isSelected ? '#ea580c' : '#ffffff'}
+                          fillOpacity={isSelected ? 0.25 : 0.9}
+                          stroke={isSelected ? '#c2410c' : '#ea580c'}
+                          strokeWidth={1.6}
+                          className="transition-all duration-200"
+                        />
+
+                        {/* Inner Capital Dot */}
+                        <circle
+                          cx={ut.cx}
+                          cy={ut.cy}
+                          r={isSelected ? 5 : 4}
+                          fill={isSelected ? '#ea580c' : '#0f172a'}
+                          stroke="#ffffff"
+                          strokeWidth={1.2}
+                          className="transition-all duration-200"
+                        />
+
+                        {/* Crisp Capital Leader Line & Delhi Pill Badge */}
+                        {(showLabels || isSelected || isHovered) && (
+                          <g className="select-none">
+                            <line
+                              x1={ut.cx + 5}
+                              y1={ut.cy - 4}
+                              x2={ut.cx + 14}
+                              y2={ut.cy - 10}
+                              stroke={isSelected ? '#c2410c' : '#0f172a'}
+                              strokeWidth={1.2}
+                              strokeOpacity={0.75}
+                            />
+                            <rect
+                              x={ut.cx + 13}
+                              y={ut.cy - 18}
+                              width="42"
+                              height="15"
+                              rx="7.5"
+                              fill={isSelected ? '#ea580c' : isHovered ? '#1e293b' : '#0f172a'}
+                              stroke="#ffffff"
+                              strokeWidth="1"
+                              filter="url(#hover-glow)"
+                            />
+                            <text
+                              x={ut.cx + 34}
+                              y={ut.cy - 10.5}
+                              textAnchor="middle"
+                              dominantBaseline="central"
+                              fill="#ffffff"
+                              className="text-[8.5px] font-extrabold tracking-tight"
+                            >
+                              ★ Delhi
+                            </text>
+                          </g>
+                        )}
+                      </g>
+                    );
+                  }
+
+                  return (
+                    <g
+                      key={ut.id}
+                      className="cursor-pointer"
+                      onClick={() => setSelectedStateId(ut.id)}
+                      onMouseEnter={(e) => handleMouseEnter(e, ut.code)}
+                    >
+                      <circle cx={ut.cx} cy={ut.cy} r={10} fill="transparent" />
+                      <circle
+                        cx={ut.cx}
+                        cy={ut.cy}
+                        r={isSelected ? 7.5 : isHovered ? 6 : 4.5}
+                        fill={isSelected ? '#ea580c' : '#ffffff'}
+                        stroke="#0f172a"
+                        strokeWidth={isSelected ? 2.2 : 1.5}
+                        className="transition-all duration-200"
+                      />
+                    </g>
+                  );
+                })}
+              </g>
             </svg>
 
             {/* Floating Interactive Hover Tooltip */}
